@@ -1,0 +1,7 @@
+# Common folders to ignore
+node_modules/
+.vscode/
+*.log
+dist/
+build/
+.env
